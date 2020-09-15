@@ -1,6 +1,6 @@
 ## Iteration 2 Plan
 ### Goal
-Improve appearance and navigation. Ending date for voting is added.
+Improve appearance and navigation. The ending date for voting is added.
 ### Features
 1. The ending date for voting is created.
 3. “Vote” and “Results” links for each question are created. 
